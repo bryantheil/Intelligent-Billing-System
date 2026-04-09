@@ -1,0 +1,20 @@
+aliases:
+  patient_id:
+    - patient id
+    - specimen id
+  collection_date:
+    - date collected
+patterns:
+  collection_date: ""
+normalization:
+  collection_date: ""
+validation:
+  patient_id: ""
+pii_policy:
+  log_raw_text: false
+  mask_fields:
+    - patient_id
+    - patient_name
+default_fields:
+  - patient_id
+  - collection_date

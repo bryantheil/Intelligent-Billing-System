@@ -1,0 +1,30 @@
+UPS Supply Chain Solutions - Pick Slip Print Time: 17-NOV-2025 08:35 AM
+Warehouse Code: WIND1 Pick Release: 17-NOV-2025 08:35 AM
+Inventory Account: 92155 SHIPPING INSTRUCTIONS: ORDER REFERENCES:
+Billing Account: 92155
+Customer Name: HEWLETT PACKARD ENTERPRISE ll R1: 0197526064
+Service Type: Carrier - Express R2: 20251119 0458
+Inventory Order #: 115012741 | | | | | | HII | Ray 6508054625
+Service Order #: 112048799 Ra; coral
+Carrier: UPS Ro:
+Level of Service: UPS Next Day Air R6: ZPTP
+Delivery Date/Time: TUESDAY |NOVEMBER 18,2025/10:30 AM R?:
+UTMS Order: No R8:
+RQ: 99999
+SHIP TO R10:
+HP Customer Support - 1-800-548-7332 R11: C2c9
+Hewlett Packard Enterprise/FSL R12: FG11
+R13: Transfer Order
+CHARLOTTE, NC 28269 R15: DELVRY03/ZIGSO_DESADV
+NC
+US
+ITEM / ITEM DESCRIPTION QTY VSN VCL LOCATOR REV LPN ITEM TYPE WT( LBS) DESIGNATOR
+JLO85-61001|92155 1 WIND1.F.3.B.1 0 FG 4
+SU X371 12VDC 240W 100-240VAC PS i uo % $e
+Total Qty: 1 Total Weight: 1 LBS
+*** End of Data ****
+3 wt (411
+(So
+ov oO
+Iv 4
+Inventory Order #: = 115012741 Service Order #: 112048799 Page 1 of 1

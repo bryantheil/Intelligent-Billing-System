@@ -1,0 +1,6 @@
+UPS Supply Chain Solutions - Pick Slip
+Print Time: 31-MAR-2026 02:28 PM
+Warehouse Code: WCMH1 Pick Release: 31-MAR-2026 02:28 PM
+Inventory Account: 36770
+Service Order #: 114188741
+Delivery Date/Time: TUESDAY ,MARCH 31,2026/05:37 PM R7:

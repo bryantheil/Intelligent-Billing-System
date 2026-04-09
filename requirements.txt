@@ -1,0 +1,28 @@
+pydantic>=2.0
+PyYAML>=6.0
+
+# PDF text-first
+pymupdf>=1.23.0
+
+# Keep pypdf as a fallback (optional but handy)
+pypdf>=4.0.0
+
+# OpenAI client for LLM extraction
+openai>=1.30.0
+python-dotenv
+
+# Google Sheets uploader
+google-api-python-client>=2.130.0
+google-auth>=2.30.0
+google-auth-httplib2>=0.2.0
+google-auth-oauthlib>=1.2.0
+
+# Testing
+pytest>=8.0.0
+
+# FastAPI file uploads
+python-multipart>=0.0.9
+fastapi>=0.111.0
+uvicorn>=0.30.0
+httpx>=0.27.0
+itsdangerous>=2.2.0
