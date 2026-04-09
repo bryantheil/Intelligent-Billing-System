@@ -1,5 +1,7 @@
 # Intelligent Document Billing System (MVP)
 
+For automatically extracting data from invoices and related documents.
+
 Hybrid agent orchestrator + deterministic tools scaffold for extracting user-requested fields and appending results to spreadsheets.
 
 ## Quickstart
